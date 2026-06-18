@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://dyvy3ktvdpomk"]
+
+[ext_resource type="Texture2D" uid="uid://mirsef5y041n" path="res://assets/Terrain/Resources/Wood/Trees/Tree1.png" id="1_j00qk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nnvrw"]
+atlas = ExtResource("1_j00qk")
+region = Rect2(0, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gvmkm"]
+atlas = ExtResource("1_j00qk")
+region = Rect2(192, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2g23"]
+atlas = ExtResource("1_j00qk")
+region = Rect2(384, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_44ud8"]
+atlas = ExtResource("1_j00qk")
+region = Rect2(576, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ind6k"]
+atlas = ExtResource("1_j00qk")
+region = Rect2(768, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6vbnm"]
+atlas = ExtResource("1_j00qk")
+region = Rect2(960, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bcqui"]
+atlas = ExtResource("1_j00qk")
+region = Rect2(1152, 0, 192, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bgygo"]
+atlas = ExtResource("1_j00qk")
+region = Rect2(1344, 0, 192, 256)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oph6y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nnvrw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gvmkm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2g23")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_44ud8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ind6k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6vbnm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bcqui")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bgygo")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hy4hq"]
+
+[node name="Tree" type="StaticBody2D" unique_id=664754500]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1657738869]
+sprite_frames = SubResource("SpriteFrames_oph6y")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.5950187
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=288694248]
+position = Vector2(0, 90)
+shape = SubResource("CapsuleShape2D_hy4hq")

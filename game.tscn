@@ -1,0 +1,35 @@
+[gd_scene format=4 uid="uid://brt1w3gbflh85"]
+
+[ext_resource type="Script" uid="uid://71wx344mfecd" path="res://game.gd" id="1_80nbo"]
+[ext_resource type="PackedScene" uid="uid://dyvy3ktvdpomk" path="res://objects/tree.tscn" id="2_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://nvl7dd3ttici" path="res://objects/rock.tscn" id="3_feb5d"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_fc0e3"]
+resource_name = "tree"
+scenes/1/scene = ExtResource("2_e2o6t")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_7jktm"]
+resource_name = "rock"
+scenes/1/scene = ExtResource("3_feb5d")
+
+[sub_resource type="TileSet" id="TileSet_ryrav"]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetScenesCollectionSource_fc0e3")
+sources/1 = SubResource("TileSetScenesCollectionSource_7jktm")
+
+[node name="Game" type="Node2D" unique_id=368567782]
+script = ExtResource("1_80nbo")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=313490397]
+
+[node name="InventoryLabel" type="Label" parent="CanvasLayer" unique_id=205654802]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 82.0
+offset_bottom = 43.0
+text = "Stone: 0"
+metadata/_edit_use_anchors_ = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1949289133]
+tile_map_data = PackedByteArray("AAA7ACQAAAAAAAAAAQBBACAAAAAAAAAAAQA9ABgAAAAAAAAAAQA9AAwAAAAAAAAAAQA0AAkAAAAAAAAAAQA7AAUAAAAAAAAAAQBEAAQAAAAAAAAAAQBFABIAAAAAAAAAAQBGABsAAAAAAAAAAQBBABUAAAAAAAAAAQA8ABgAAAAAAAAAAQA0AB8AAAAAAAAAAQAzABcAAAAAAAAAAQA3ABQAAAAAAAAAAQAzABEAAAAAAAAAAQA0ABEAAAAAAAAAAQA2AAUAAAAAAAAAAQAyAAIAAAAAAAAAAQA/AAIAAAAAAAAAAQBBAAsAAAAAAAAAAQBGAAwAAAAAAAAAAQAwAA4AAQAAAAAAAQAvAA8AAQAAAAAAAQAvAAsAAQAAAAAAAQAvAA0AAQAAAAAAAQAtAA4AAQAAAAAAAQAuAAwAAQAAAAAAAQAtAA0AAQAAAAAAAQAtAAwAAQAAAAAAAQAuAA0AAQAAAAAAAQAuAA4AAQAAAAAAAQAtAA8AAQAAAAAAAQAuAA8AAQAAAAAAAQAvAA4AAQAAAAAAAQAvAAwAAQAAAAAAAQAtAAsAAQAAAAAAAQAuAAsAAQAAAAAAAQAwAAwAAQAAAAAAAQAwAA0AAQAAAAAAAQAtABAAAQAAAAAAAQAsABAAAQAAAAAAAQArAA4AAQAAAAAAAQArAAoAAQAAAAAAAQApAAwAAQAAAAAAAQAtAAoAAQAAAAAAAQAsAAkAAQAAAAAAAQApAAcAAQAAAAAAAQAoAAoAAQAAAAAAAQAoAAsAAQAAAAAAAQAnAA4AAQAAAAAAAQAoABAAAQAAAAAAAQArABAAAQAAAAAAAQAqABMAAQAAAAAAAQAoABMAAQAAAAAAAQAsABIAAQAAAAAAAQAtABIAAQAAAAAAAQAsAA0AAQAAAAAAAQAsAAsAAQAAAAAAAQAqAA0AAQAAAAAAAQAsAA8AAQAAAAAAAQArAAwAAQAAAAAAAQAqAA8AAQAAAAAAAQA=")
+tile_set = SubResource("TileSet_ryrav")

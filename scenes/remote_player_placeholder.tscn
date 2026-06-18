@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://by3ntdmg68lm3"]
+
+[ext_resource type="Texture2D" uid="uid://dk0enwern5lx1" path="res://assets/Units/Black Units/Warrior/Warrior_Idle.png" id="1_wo3mm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sjw62"]
+atlas = ExtResource("1_wo3mm")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xu303"]
+atlas = ExtResource("1_wo3mm")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32sxh"]
+atlas = ExtResource("1_wo3mm")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_626qr"]
+atlas = ExtResource("1_wo3mm")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_evh2q"]
+atlas = ExtResource("1_wo3mm")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ie7vy"]
+atlas = ExtResource("1_wo3mm")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sii46"]
+atlas = ExtResource("1_wo3mm")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pqkqa"]
+atlas = ExtResource("1_wo3mm")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aphaj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sjw62")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xu303")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32sxh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_626qr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_evh2q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ie7vy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sii46")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pqkqa")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="CharacterBody2D" unique_id=670416521]
+
+[node name="Label" type="Label" parent="." unique_id=1195906870]
+offset_left = -28.0
+offset_top = -78.0
+offset_right = 16.0
+offset_bottom = -55.0
+text = "name"
+horizontal_alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=999487149]
+sprite_frames = SubResource("SpriteFrames_aphaj")
+frame_progress = 0.23419392

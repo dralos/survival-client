@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bvxgcmbobfmyc"]
+
+[ext_resource type="Script" uid="uid://71wx344mfecd" path="res://game.gd" id="1_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://dyvy3ktvdpomk" path="res://objects/tree.tscn" id="2_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://nvl7dd3ttici" path="res://objects/rock.tscn" id="3_iywne"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_p57ef"]
+resource_name = "tree"
+scenes/1/scene = ExtResource("2_lbhrr")
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_u5sy4"]
+resource_name = "rock"
+scenes/1/scene = ExtResource("3_iywne")
+
+[sub_resource type="TileSet" id="TileSet_gee14"]
+sources/0 = SubResource("TileSetScenesCollectionSource_p57ef")
+sources/1 = SubResource("TileSetScenesCollectionSource_u5sy4")
+
+[node name="Game" type="Node2D" unique_id=1629743983]
+script = ExtResource("1_lnu2h")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=725907329]
+
+[node name="InventoryLabel" type="Label" parent="CanvasLayer" unique_id=843403086]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 82.0
+offset_bottom = 43.0
+text = "Stone: 0"
+metadata/_edit_use_anchors_ = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1711667163]
+tile_set = SubResource("TileSet_gee14")
+rendering_quadrant_size = 64

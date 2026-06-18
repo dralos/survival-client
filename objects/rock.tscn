@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://nvl7dd3ttici"]
+
+[ext_resource type="Texture2D" uid="uid://bn722pvx5tidb" path="res://assets/Terrain/Decorations/Rocks/Rock1.png" id="1_d1bt4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n34q8"]
+
+[node name="rock_1" type="StaticBody2D" unique_id=929860347]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=165245442]
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_n34q8")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=38374965]
+texture = ExtResource("1_d1bt4")
